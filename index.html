@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CS Institute — Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: url('/hero.jpg') no-repeat center center/cover;
+        min-height: 80vh;
+        position: relative;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        text-align: center;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(0,0,0,0.55); /* overlay */
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .hero-content h1 {
+        font-size: 3rem;
+        font-weight: bold;
+      }
+
+      .hero-content p {
+        font-size: 1.2rem;
+      }
+
+      footer {
+        background: #f8f9fa;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="border-bottom">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">CS Institute</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div id="mainNav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Learn, Build, and Lead in Computer Science</h1>
+        <p class="lead">A modern institute focused on practical skills, strong fundamentals, and real-world projects.</p>
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <a class="btn btn-primary btn-lg" href="admissions.html">Apply Now</a>
+          <a class="btn btn-outline-light btn-lg" href="courses.html">Browse Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="h3 text-center mb-4">Highlights</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5">Modern Curriculum</h3>
+                <p class="text-secondary mb-0">Data Structures, Algorithms, Systems, AI/ML, and Full-Stack Engineering with current tools.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5">Project-Driven</h3>
+                <p class="text-secondary mb-0">Build a strong portfolio with labs, hackathons, and guided capstone projects.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5">Career Support</h3>
+                <p class="text-secondary mb-0">Resume workshops, mock interviews, and connections with hiring partners.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a class="btn btn-primary" href="about.html">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top">
+      <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small text-secondary">© <span id="year"></span> CS Institute. All rights reserved.</p>
+        <a class="small" href="contact.html">Get in touch</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

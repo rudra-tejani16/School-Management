@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CS Institute — Admissions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <header class="border-bottom">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">CS Institute</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div id="mainNav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <h1 class="h2 mb-4">Admissions</h1>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <ol class="list-group list-group-numbered">
+              <li class="list-group-item">Review course options and prerequisites</li>
+              <li class="list-group-item">Submit online application with transcripts</li>
+              <li class="list-group-item">Attend a short technical assessment</li>
+              <li class="list-group-item">Interview with faculty</li>
+              <li class="list-group-item">Receive decision and enroll</li>
+            </ol>
+
+            <div class="mt-4">
+              <h2 class="h5">Key Dates</h2>
+              <ul class="text-secondary mb-0">
+                <li>Fall Intake: Applications close Aug 15</li>
+                <li>Spring Intake: Applications close Dec 15</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="p-4 border rounded-3">
+              <h2 class="h6 mb-3">Requirements</h2>
+              <ul class="text-secondary mb-0">
+                <li>High school diploma or equivalent</li>
+                <li>Math proficiency (algebra & basic calculus)</li>
+                <li>Basic programming exposure recommended</li>
+              </ul>
+              <div class="d-grid mt-3">
+                <a class="btn btn-primary" href="contact.html">Ask Admissions</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-warning mt-4" role="alert">
+          Financial aid and scholarships are available. Reach out for guidance.
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-4 border-top">
+      <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small text-secondary">© <span id="year"></span> CS Institute. All rights reserved.</p>
+        <a class="small" href="contact.html">Get in touch</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CS Institute — About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <header class="border-bottom">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">CS Institute</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div id="mainNav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+              <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <h1 class="h2 mb-3">About CS Institute</h1>
+        <p class="lead text-secondary">We are a teaching-first institute dedicated to building excellent software engineers with strong fundamentals and practical experience.</p>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6">
+            <div class="p-4 border rounded-3 h-100">
+              <h2 class="h5 mb-2">Mission</h2>
+              <p class="mb-0 text-secondary">To deliver accessible, high-quality computer science education and empower learners to create real-world impact through technology.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-4 border rounded-3 h-100">
+              <h2 class="h5 mb-2">Values</h2>
+              <ul class="mb-0 text-secondary">
+                <li>Clarity over complexity</li>
+                <li>Build by doing</li>
+                <li>Community and mentorship</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h4 mt-5 mb-3">Leadership</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="border rounded-3 p-3 h-100">
+              <h3 class="h6 mb-1">Dr. A. Sharma</h3>
+              <p class="small text-secondary mb-0">Director • Systems & Networking</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="border rounded-3 p-3 h-100">
+              <h3 class="h6 mb-1">Prof. R. Iyer</h3>
+              <p class="small text-secondary mb-0">Head of Curriculum • Algorithms</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="border rounded-3 p-3 h-100">
+              <h3 class="h6 mb-1">Ms. K. Patel</h3>
+              <p class="small text-secondary mb-0">Industry Partnerships • Careers</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h4 mt-5 mb-3">Accreditations</h2>
+        <ul class="text-secondary">
+          <li>Recognized by National Education Board</li>
+          <li>Industry Advisory Council with leading tech firms</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="py-4 border-top">
+      <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small text-secondary">© <span id="year"></span> CS Institute. All rights reserved.</p>
+        <a class="small" href="contact.html">Get in touch</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
